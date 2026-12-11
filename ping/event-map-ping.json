@@ -1,0 +1,49 @@
+{
+ "Play_sfx_hud_Pings_MIA": {
+  "event_id": 3011805125,
+  "found": true,
+  "actions": [
+   {
+    "action": 276758179,
+    "type": "0x403",
+    "target": 145154827
+   }
+  ],
+  "sounds": [
+   {
+    "chain": [
+     "Event:3011805125",
+     "Action:276758179(0x403)",
+     "Sound:145154827"
+    ],
+    "wem": 712639833,
+    "stream": 0,
+    "have": true
+   }
+  ]
+ },
+ "Play_sfx_hud_base_Pings_MIA": {
+  "event_id": 1549281483,
+  "found": true,
+  "actions": [
+   {
+    "action": 39081826,
+    "type": "0x403",
+    "target": 1040996852
+   }
+  ],
+  "sounds": [
+   {
+    "chain": [
+     "Event:1549281483",
+     "Action:39081826(0x403)",
+     "LayerCntr:1040996852",
+     "Sound:518352673"
+    ],
+    "wem": 712639833,
+    "stream": 0,
+    "have": true
+   }
+  ]
+ }
+}

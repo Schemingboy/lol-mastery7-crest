@@ -1,0 +1,1036 @@
+=== Loadouts/SummonerEmotes/Particles/Masteries/Crest_Skin07_01  [VfxSystemDefinitionData]
+complexEmitterDefinitionData: 
+  - 
+    __class: VfxEmitterDefinitionData
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.15
+    particleLinger: 10.15
+    lifetime: 0.1
+    isSingleParticle: True
+    emitterName: 'Glow_01'
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 330, 0)
+    FlexShapeDefinition: 
+      __class: VfxFlexShapeDefinitionData
+      scaleEmitOffsetByBoundObjectSize: 0.004
+    blendMode: 4
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 1
+        values: 
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    pass: 2
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (60, 60, 0)
+    texture: 'ASSETS/Shared/Particles/Emotes/Masteries/Mastery_Glow_01.dds'
+    frameRate: 30
+    numFrames: 9
+    startFrame: 1
+    texDiv: (3, 3)
+  - 
+    __class: VfxEmitterDefinitionData
+    timeBeforeFirstEmission: 1.3
+    rate: 
+      __class: ValueFloat
+      constantValue: 20
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.3
+      dynamics: 
+        __class: VfxAnimatedFloatVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 1
+              - 1.2
+        times: 
+          - 0
+        values: 
+          - 0.3
+    particleLinger: 10.3
+    lifetime: 1.4
+    isSingleParticle: True
+    emitterName: 'Sparks_1'
+    disabled: True
+    birthVelocity: 
+      __class: ValueVector3
+      constantValue: (0, 300, 0)
+    birthDrag: 
+      __class: ValueVector3
+      constantValue: (0, 5, 5)
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    SpawnShape: 
+      __class: VfxShapeLegacy
+      emitOffset: 
+        __class: ValueVector3
+        constantValue: (10, 10, 10)
+        dynamics: 
+          __class: VfxAnimatedVector3fVariableData
+          probabilityTables: 
+            - 
+              __class: VfxProbabilityTableData
+              keyTimes: 
+                - 0
+                - 1
+              keyValues: 
+                - -1
+                - 1
+            - 
+              __class: VfxProbabilityTableData
+              keyTimes: 
+                - 0
+                - 1
+              keyValues: 
+                - -1
+                - 1
+            - 
+              __class: VfxProbabilityTableData
+              keyTimes: 
+                - 0
+                - 1
+              keyValues: 
+                - -1
+                - 1
+          times: 
+            - 0
+          values: 
+            - (10, 10, 10)
+      emitRotationAngles: 
+        - 
+          __class: ValueFloat
+          constantValue: 1
+          dynamics: 
+            __class: VfxAnimatedFloatVariableData
+            probabilityTables: 
+              - 
+                __class: VfxProbabilityTableData
+                keyTimes: 
+                  - 0
+                  - 1
+                keyValues: 
+                  - 0
+                  - 360
+            times: 
+              - 0
+            values: 
+              - 1
+        - 
+          __class: ValueFloat
+          constantValue: 1
+          dynamics: 
+            __class: VfxAnimatedFloatVariableData
+            probabilityTables: 
+              - 
+                __class: VfxProbabilityTableData
+                keyTimes: 
+                  - 0
+                  - 1
+                keyValues: 
+                  - 0
+                  - 360
+            times: 
+              - 0
+            values: 
+              - 1
+      emitRotationAxes: 
+        - (1, 0, 0)
+        - (0, 1, 0)
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 330, 0)
+    blendMode: 4
+    birthColor: 
+      __class: ValueColor
+      constantValue: (1, 1, 1, 0.462745)
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 1
+        values: 
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    isUniformScale: True
+    birthRotation0: 
+      __class: ValueVector3
+      constantValue: (1, 0, 0)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 0
+              - 360
+          - 
+            __class: VfxProbabilityTableData
+          - 
+            __class: VfxProbabilityTableData
+        times: 
+          - 0
+        values: 
+          - (1, 0, 0)
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (15, 15, 0)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 1
+              - 1.5
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 1
+              - 1.5
+          - 
+            __class: VfxProbabilityTableData
+        times: 
+          - 0
+        values: 
+          - (15, 15, 0)
+    texture: 'ASSETS/Shared/Particles/Emotes/Masteries/Mastery_Glow_01.dds'
+    frameRate: 20
+    numFrames: 9
+    startFrame: 1
+    texDiv: (3, 3)
+  - 
+    __class: VfxEmitterDefinitionData
+    timeBeforeFirstEmission: 0.21
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.1
+    particleLinger: 10.1
+    lifetime: 0.31
+    isSingleParticle: True
+    emitterName: 'Glow_2'
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (-30, 310, 0)
+    FlexShapeDefinition: 
+      __class: VfxFlexShapeDefinitionData
+      scaleEmitOffsetByBoundObjectSize: 0.004
+    blendMode: 4
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 1
+        values: 
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    pass: 2
+    birthRotation0: 
+      __class: ValueVector3
+      constantValue: (1, 1, 0)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 0
+              - 360
+          - 
+            __class: VfxProbabilityTableData
+          - 
+            __class: VfxProbabilityTableData
+        times: 
+          - 0
+        values: 
+          - (1, 1, 0)
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (60, 60, 0)
+    texture: 'ASSETS/Shared/Particles/Emotes/Masteries/Mastery_Glow_01.dds'
+    frameRate: 30
+    numFrames: 9
+    startFrame: 1
+    texDiv: (3, 3)
+  - 
+    __class: VfxEmitterDefinitionData
+    timeBeforeFirstEmission: 0.3
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.3
+    particleLinger: 10.3
+    lifetime: 0.4
+    isSingleParticle: True
+    emitterName: 'Glow_3'
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 300, 0)
+    FlexShapeDefinition: 
+      __class: VfxFlexShapeDefinitionData
+      scaleEmitOffsetByBoundObjectSize: 0.004
+    blendMode: 4
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 1
+        values: 
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    pass: 2
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (120, 120, 0)
+    texture: 'ASSETS/Shared/Particles/Emotes/Masteries/Mastery_Glow_01.dds'
+    frameRate: 30
+    numFrames: 9
+    startFrame: 1
+    texDiv: (3, 3)
+  - 
+    __class: VfxEmitterDefinitionData
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 4
+    lifetime: 0.1
+    isSingleParticle: True
+    emitterName: 'Temp_MeshAnim'
+    importance: 2
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 250, 0)
+    FlexShapeDefinition: 
+      __class: VfxFlexShapeDefinitionData
+      scaleEmitOffsetByBoundObjectSize: 0.004
+    primitive: 
+      __class: VfxPrimitiveMesh
+      mMesh: 
+        __class: VfxMeshDefinitionData
+        mMeshName: 'ASSETS/Shared/Particles/Emotes/Masteries/Crest_Skin07_01.skn'
+        mMeshSkeletonName: 'ASSETS/Shared/Particles/Emotes/Masteries/Crest_Skin07_01.skl'
+        mAnimationName: 'ASSETS/Shared/Particles/Emotes/Masteries/Crest_Skin07_01.anm'
+    blendMode: 1
+    pass: 1
+    disableBackfaceCull: True
+    birthRotation0: 
+      __class: ValueVector3
+      constantValue: (25, 0, 0)
+    isLocalOrientation: False
+    texture: 'ASSETS/Shared/Particles/Emotes/Masteries/Mastery_Crest_07.dds'
+  - 
+    __class: VfxEmitterDefinitionData
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.3
+    particleLinger: 10.3
+    lifetime: 0.1
+    isSingleParticle: True
+    emitterName: 'Ring_1'
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 330, 0)
+    FlexShapeDefinition: 
+      __class: VfxFlexShapeDefinitionData
+      scaleEmitOffsetByBoundObjectSize: 0.004
+    blendMode: 4
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 1
+        values: 
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (80, 80, 80)
+    scale0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 0.3
+          - 1
+        values: 
+          - (0.2, 0.2, 0.2)
+          - (0.8, 0.8, 0.8)
+          - (1, 1, 1)
+    texture: 'ASSETS/Shared/Particles/Emotes/Masteries/Mastery_Glow_06.dds'
+    frameRate: 30
+    numFrames: 16
+    startFrame: 1
+    texDiv: (4, 4)
+  - 
+    __class: VfxEmitterDefinitionData
+    timeBeforeFirstEmission: 5.7
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.3
+    lifetime: 5.8
+    isSingleParticle: True
+    emitterName: 'Glow_end'
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 280, 0)
+    FlexShapeDefinition: 
+      __class: VfxFlexShapeDefinitionData
+      scaleEmitOffsetByBoundObjectSize: 0.004
+    blendMode: 4
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 1
+        values: 
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    pass: 2
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (30, 30, 30)
+    texture: 'ASSETS/Shared/Particles/Emotes/Masteries/Mastery_Glow_01.dds'
+    frameRate: 30
+    numFrames: 9
+    startFrame: 1
+    texDiv: (3, 3)
+  - 
+    __class: VfxEmitterDefinitionData
+    timeBeforeFirstEmission: 1.2
+    rate: 
+      __class: ValueFloat
+      constantValue: 20
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.3
+    particleLinger: 10.3
+    lifetime: 8.2
+    isSingleParticle: True
+    emitterName: 'SparklesRight'
+    birthVelocity: 
+      __class: ValueVector3
+      constantValue: (0, 300, 0)
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    SpawnShape: 
+      __class: VfxShapeLegacy
+      emitRotationAngles: 
+        - 
+          __class: ValueFloat
+          constantValue: 1
+          dynamics: 
+            __class: VfxAnimatedFloatVariableData
+            probabilityTables: 
+              - 
+                __class: VfxProbabilityTableData
+                keyTimes: 
+                  - 0
+                  - 1
+                keyValues: 
+                  - 0
+                  - 360
+            times: 
+              - 0
+            values: 
+              - 1
+        - 
+          __class: ValueFloat
+          constantValue: 1
+          dynamics: 
+            __class: VfxAnimatedFloatVariableData
+            probabilityTables: 
+              - 
+                __class: VfxProbabilityTableData
+                keyTimes: 
+                  - 0
+                  - 1
+                keyValues: 
+                  - 0
+                  - 360
+            times: 
+              - 0
+            values: 
+              - 1
+      emitRotationAxes: 
+        - (1, 0, 0)
+        - (0, 1, 0)
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 330, 0)
+    FlexShapeDefinition: 
+      __class: VfxFlexShapeDefinitionData
+      scaleEmitOffsetByBoundObjectSize: 0.004
+    blendMode: 4
+    birthColor: 
+      __class: ValueColor
+      constantValue: (1, 0.972549, 0.560784, 1)
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 0.3
+          - 1
+        values: 
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 1)
+          - (0.729412, 0.564706, 0.07451, 1)
+    pass: 8
+    colorLookUpTypeY: 3
+    particleIsLocalOrientation: True
+    isUniformScale: True
+    birthRotation0: 
+      __class: ValueVector3
+      constantValue: (90, 0, 0)
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (10, 10, 0)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 0.9
+              - 1
+            keyValues: 
+              - 0.5
+              - 2
+              - 3
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 0.8
+              - 1
+          - 
+            __class: VfxProbabilityTableData
+        times: 
+          - 0
+        values: 
+          - (10, 10, 0)
+    scale0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 0.1
+          - 0.2
+          - 1
+        values: 
+          - (0, 0, 0)
+          - (2, 2, 0)
+          - (1, 1, 1)
+          - (0, 0, 0)
+    texture: 'ASSETS/Shared/Particles/Emotes/Masteries/Mastery_Sparks_02.dds'
+  - 
+    __class: VfxEmitterDefinitionData
+    timeBeforeFirstEmission: 1.2
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.3
+    particleLinger: 10.3
+    lifetime: 1.3
+    isSingleParticle: True
+    emitterName: 'Ring_2'
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 330, 0)
+    FlexShapeDefinition: 
+      __class: VfxFlexShapeDefinitionData
+      scaleEmitOffsetByBoundObjectSize: 0.004
+    blendMode: 4
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 1
+        values: 
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (80, 80, 80)
+    scale0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 0.3
+          - 1
+        values: 
+          - (0.2, 0.2, 0.2)
+          - (0.8, 0.8, 0.8)
+          - (1, 1, 1)
+    texture: 'ASSETS/Shared/Particles/Emotes/Masteries/Mastery_Glow_06.dds'
+    frameRate: 30
+    numFrames: 16
+    startFrame: 1
+    texDiv: (4, 4)
+  - 
+    __class: VfxEmitterDefinitionData
+    rate: 
+      __class: ValueFloat
+      constantValue: 8
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 2.5
+      dynamics: 
+        __class: VfxAnimatedFloatVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 0.6
+              - 1
+        times: 
+          - 0
+        values: 
+          - 2.5
+    particleLinger: 12.5
+    lifetime: 4
+    emitterName: 'sparkles1'
+    birthVelocity: 
+      __class: ValueVector3
+      constantValue: (25, 50, 25)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 1
+              - -1
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 0.5
+              - -0.5
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 1
+              - -1
+        times: 
+          - 0
+        values: 
+          - (25, 50, 25)
+    birthDrag: 
+      __class: ValueVector3
+      constantValue: (1, 1, 1)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - -1
+              - 1
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - -1
+              - 1
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - -1
+              - 1
+        times: 
+          - 0
+        values: 
+          - (1, 1, 1)
+    velocity: 
+      __class: ValueVector3
+      constantValue: (1, 15, 1)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 0.4
+          - 0.7
+          - 1
+        values: 
+          - (2.075, 31.875, 2.15)
+          - (1.575, 22.875, 1.65)
+          - (0.725, 11.25, 0.975)
+          - (0, 0, 0)
+    drag: 
+      __class: ValueVector3
+      constantValue: (1, 1, 1)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 1
+        values: 
+          - (0, 0, 0)
+          - (2, 2, 2)
+    worldAcceleration: 
+      __class: IntegratedValueVector3
+      constantValue: (0, -1330, 0)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 1
+        values: 
+          - (0, -0, 0)
+          - (0, -0, 0)
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    emissionMeshScale: 1.2
+    SpawnShape: 
+      __class: VfxShapeSphere
+      radius: 18
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 280, 0)
+    FlexShapeDefinition: 
+      __class: VfxFlexShapeDefinitionData
+      scaleEmitOffsetByBoundObjectSize: 0.004
+    blendMode: 4
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 0.5
+          - 1
+        values: 
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 1)
+          - (1, 1, 1, -0)
+    pass: 3
+    particleIsLocalOrientation: True
+    isUniformScale: True
+    birthRotation0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 0
+              - 360
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 0
+              - 360
+          - 
+            __class: VfxProbabilityTableData
+        times: 
+          - 0
+        values: 
+          - (0, 0, 0)
+    isLocalOrientation: False
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (15, 15, 1)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 0.75
+              - 0.8
+              - 1
+            keyValues: 
+              - 0.3
+              - 0.3
+              - 0.8
+              - 0.8
+          - 
+            __class: VfxProbabilityTableData
+          - 
+            __class: VfxProbabilityTableData
+        times: 
+          - 0
+        values: 
+          - (15, 15, 1)
+    scale0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 0.1
+          - 0.35
+          - 0.6
+          - 0.7
+          - 0.8
+          - 1
+        values: 
+          - (1, 1, 1)
+          - (1, 1, 1)
+          - (1, 1, 1)
+          - (1, 1, 1)
+          - (0.525, 1, 1)
+          - (0.2, 1, 1)
+          - (0, 1, 1)
+    texture: 'ASSETS/Shared/Particles/Mastery_Sparks_06.dds'
+  - 
+    __class: VfxEmitterDefinitionData
+    timeBeforeFirstEmission: 1.3
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.3
+    particleLinger: 10.3
+    lifetime: 1.4
+    isSingleParticle: True
+    emitterName: 'Ring_3'
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 330, 0)
+    blendMode: 4
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 1
+        values: 
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (120, 120, 120)
+    scale0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 0.3
+          - 1
+        values: 
+          - (0.2, 0.2, 0.2)
+          - (0.8, 0.8, 0.8)
+          - (1, 1, 1)
+    texture: 'ASSETS/Shared/Particles/Emotes/Masteries/Malphite_Skin06_Z_Ring_01.dds'
+  - 
+    __class: VfxEmitterDefinitionData
+    timeBeforeFirstEmission: 1.5
+    rate: 
+      __class: ValueFloat
+      constantValue: 3
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLinger: 11
+    lifetime: 3.5
+    emitterName: 'Aura'
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 315, 0)
+    blendMode: 4
+    birthColor: 
+      __class: ValueColor
+      constantValue: (1, 1, 1, 0.588235)
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 0.3
+          - 1
+        values: 
+          - (1, 1, 1, 0)
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    birthRotation0: 
+      __class: ValueVector3
+      constantValue: (1, 1, 0)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 0
+              - 360
+          - 
+            __class: VfxProbabilityTableData
+          - 
+            __class: VfxProbabilityTableData
+        times: 
+          - 0
+        values: 
+          - (1, 1, 0)
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (100, 100, 100)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 0.8
+              - 1.2
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 0.8
+              - 1.2
+          - 
+            __class: VfxProbabilityTableData
+        times: 
+          - 0
+        values: 
+          - (100, 100, 100)
+    scale0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 1
+        values: 
+          - (0.3, 0.3, 0.3)
+          - (1, 1, 1)
+    texture: 'ASSETS/Shared/Particles/Emotes/Masteries/Mastery_Glow_09.dds'
+particleName: 'Crest_Skin07_01'
+particlePath: 'Loadouts/SummonerEmotes/Particles/Masteries/Crest_Skin07_01'
+soundPersistentDefault: 'Play_sfx_MasteryEmote_Level7_buffactivate'
+flags: 193
+Transform: (1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -205, 0, 1)
+drawingLayer: 1
+

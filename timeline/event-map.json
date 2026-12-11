@@ -1,0 +1,48 @@
+{
+ "Play_sfx_MasteryEmote_Level7_buffactivate": {
+  "event_id": 238286586,
+  "found": true,
+  "actions": [
+   {
+    "action": 204535037,
+    "type": "0x403",
+    "target": 359708667
+   }
+  ],
+  "sounds": [
+   {
+    "chain": [
+     "Event:238286586",
+     "Action:204535037(0x403)",
+     "Sound:359708667"
+    ],
+    "wem": 500605162,
+    "stream": 2,
+    "have": true
+   }
+  ]
+ },
+ "Play_sfx_MasteryEmoteSkin02_Level7_buffactivate": {
+  "event_id": 2714665623,
+  "found": true,
+  "actions": [
+   {
+    "action": 725744771,
+    "type": "0x403",
+    "target": 850507269
+   }
+  ],
+  "sounds": [
+   {
+    "chain": [
+     "Event:2714665623",
+     "Action:725744771(0x403)",
+     "Sound:850507269"
+    ],
+    "wem": 397524233,
+    "stream": 2,
+    "have": true
+   }
+  ]
+ }
+}

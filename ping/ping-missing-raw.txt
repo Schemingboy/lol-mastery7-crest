@@ -1,0 +1,728 @@
+=== Shared/Particles/SR_Pings_Missing  [VfxSystemDefinitionData]
+complexEmitterDefinitionData: 
+  - 
+    __class: VfxEmitterDefinitionData
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 2.25
+    particleLinger: 12
+    lifetime: 2
+    isSingleParticle: True
+    emitterName: 'MIA'
+    importance: 2
+    colorblindVisibility: 1
+    birthVelocity: 
+      __class: ValueVector3
+      constantValue: (0, 170, 0)
+    birthDrag: 
+      __class: ValueVector3
+      constantValue: (0, 8, 0)
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 20, 0)
+    particleColorTexture: 'ASSETS/Shared/Particles/alpha_20_03.dds'
+    blendMode: 1
+    pass: 25
+    miscRenderFlags: 5
+    isUniformScale: True
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (32, 1, 1)
+    texture: 'ASSETS/Shared/Particles/PingUpdate/PNG/EnemyMissing_128x128.tex'
+  - 
+    __class: VfxEmitterDefinitionData
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 2.25
+    particleLinger: 0.75
+    lifetime: 3.5
+    isSingleParticle: True
+    emitterName: 'Shadow2'
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 30, 0)
+    primitive: 
+      __class: VfxPrimitiveArbitraryQuad
+    blendMode: 1
+    birthColor: 
+      __class: ValueColor
+      constantValue: (0.176471, 0.168627, 0, 1)
+    Color: 
+      __class: ValueColor
+      constantValue: (0.180392, 0.180392, 0.027451, 0.470588)
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 0.1
+          - 0.9
+          - 1
+        values: 
+          - (0.180392, 0.180392, 0.027451, 0)
+          - (0.180392, 0.180392, 0.027451, 0.470588)
+          - (0.180392, 0.180392, 0.027451, 0.470588)
+          - (0.126276, 0.126276, 0.0192159, 0)
+    pass: 20
+    meshRenderFlags: 0
+    miscRenderFlags: 1
+    isGroundLayer: True
+    useNavmeshMask: True
+    birthRotation0: 
+      __class: ValueVector3
+      constantValue: (40, 0, 0)
+    isLocalOrientation: False
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (40, 60, 1)
+    texture: 'ASSETS/Shared/Particles/3026_Items_glow_03.SKINS_Gangplank_Skin33.dds'
+  - 
+    __class: VfxEmitterDefinitionData
+    rate: 
+      __class: ValueFloat
+      constantValue: 1.3
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.8
+    lifetime: 2
+    emitterName: 'silver-ring'
+    colorblindVisibility: 1
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    primitive: 
+      __class: VfxPrimitiveArbitraryQuad
+    blendMode: 1
+    birthColor: 
+      __class: ValueColor
+      constantValue: (0.940002, 0.719997, 0.0800031, 0.500008)
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 0.1
+          - 0.75382
+          - 1
+        values: 
+          - (1, 1, 1, 0)
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    meshRenderFlags: 0
+    miscRenderFlags: 1
+    isUniformScale: True
+    isGroundLayer: True
+    birthRotation0: 
+      __class: ValueVector3
+      constantValue: (40, 0, 75)
+    isLocalOrientation: False
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (50, 1, 1)
+    scale0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 0.2
+          - 1
+        values: 
+          - (0.1, 0.66, 0.66)
+          - (0.7, 0.389378, 0.61833)
+          - (1, 1, 1)
+    texture: 'ASSETS/Shared/Particles/PingUpdate/PNG/Ripple_Shadow.tex'
+  - 
+    __class: VfxEmitterDefinitionData
+    timeBeforeFirstEmission: 0.18
+    rate: 
+      __class: ValueFloat
+      constantValue: 1.3
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.4
+    lifetime: 2
+    emitterName: 'silver-ring1'
+    colorblindVisibility: 1
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    primitive: 
+      __class: VfxPrimitiveArbitraryQuad
+    blendMode: 4
+    birthColor: 
+      __class: ValueColor
+      constantValue: (0.940002, 0.719997, 0.0800031, 0.500008)
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 0.1
+          - 0.75382
+          - 1
+        values: 
+          - (1, 1, 1, 0)
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    meshRenderFlags: 0
+    miscRenderFlags: 1
+    isUniformScale: True
+    isGroundLayer: True
+    birthRotation0: 
+      __class: ValueVector3
+      constantValue: (40, 0, 75)
+    isLocalOrientation: False
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (50, 1, 1)
+    scale0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 0.4
+          - 1
+        values: 
+          - (0.1, 0.66, 0.66)
+          - (0.5, 0.389378, 0.61833)
+          - (1, 1, 1)
+    texture: 'ASSETS/Shared/Particles/PingUpdate/PNG/Ripple_NoShadow.tex'
+  - 
+    __class: VfxEmitterDefinitionData
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.3
+    particleLinger: 1
+    lifetime: 1
+    isSingleParticle: True
+    emitterName: 'Flash'
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 35, 0)
+    FlexShapeDefinition: 
+      __class: VfxFlexShapeDefinitionData
+      scaleEmitOffsetByBoundObjectSize: 0.005
+    birthColor: 
+      __class: ValueColor
+      constantValue: (1, 1, 1, 0.229999)
+    Color: 
+      __class: ValueColor
+      constantValue: (1, 0.917647, 0.00784314, 0.541176)
+    pass: 111
+    miscRenderFlags: 1
+    isUniformScale: True
+    birthRotation0: 
+      __class: ValueVector3
+      constantValue: (1, 0, 0)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 0
+              - 360
+          - 
+            __class: VfxProbabilityTableData
+          - 
+            __class: VfxProbabilityTableData
+        times: 
+          - 0
+        values: 
+          - (1, 0, 0)
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (40, 1, 1)
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        probabilityTables: 
+          - 
+            __class: VfxProbabilityTableData
+            keyTimes: 
+              - 0
+              - 1
+            keyValues: 
+              - 0.8
+              - 1.2
+          - 
+            __class: VfxProbabilityTableData
+          - 
+            __class: VfxProbabilityTableData
+        times: 
+          - 0
+        values: 
+          - (40, 1, 1)
+    scale0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 0.1
+          - 1
+        values: 
+          - (0, 0.5, 0.5)
+          - (1, 1, 1)
+          - (0.2, 0.2, 2)
+    texture: 'ASSETS/Shared/Particles/Library/HitEffect/Flare-Omnimax.DDS'
+  - 
+    __class: VfxEmitterDefinitionData
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.2
+    particleLinger: 10.2
+    lifetime: 1
+    emitterName: 'Flash1'
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 35, 0)
+    FlexShapeDefinition: 
+      __class: VfxFlexShapeDefinitionData
+      scaleEmitOffsetByBoundObjectSize: 0.005
+    birthColor: 
+      __class: ValueColor
+      constantValue: (1, 1, 1, 0.190005)
+    Color: 
+      __class: ValueColor
+      constantValue: (1, 0.988235, 0.647059, 1)
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 0.6
+          - 1
+        values: 
+          - (1, 0.988235, 0.647059, 1)
+          - (1, 0.988235, 0.647059, 1)
+          - (0.701961, 0.693703, 0.45421, 1)
+    pass: 30
+    miscRenderFlags: 1
+    isUniformScale: True
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (200, 1, 1)
+    scale0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 0.1
+          - 1
+        values: 
+          - (0.5, 0.5, 0.5)
+          - (1, 1, 1)
+          - (0.1, 0.1, 0.1)
+    texture: 'ASSETS/Shared/Particles/Library/HitEffect/Flare-Omnimax.DDS'
+  - 
+    __class: VfxEmitterDefinitionData
+    rate: 
+      __class: ValueFloat
+      constantValue: 1.3
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.8
+    lifetime: 2
+    emitterName: 'silver-ring '
+    colorblindVisibility: 2
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    primitive: 
+      __class: VfxPrimitiveArbitraryQuad
+    blendMode: 1
+    birthColor: 
+      __class: ValueColor
+      constantValue: (0.968627, 0.894118, 0.109804, 0.501961)
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 0.1
+          - 0.75382
+          - 1
+        values: 
+          - (1, 1, 1, 0)
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    meshRenderFlags: 0
+    miscRenderFlags: 1
+    isUniformScale: True
+    isGroundLayer: True
+    birthRotation0: 
+      __class: ValueVector3
+      constantValue: (40, 0, 75)
+    isLocalOrientation: False
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (50, 1, 1)
+    scale0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 0.2
+          - 1
+        values: 
+          - (0.1, 0.66, 0.66)
+          - (0.7, 0.389378, 0.61833)
+          - (1, 1, 1)
+    texture: 'ASSETS/Shared/Particles/PingUpdate/PNG/Ripple_Shadow.tex'
+  - 
+    __class: VfxEmitterDefinitionData
+    timeBeforeFirstEmission: 0.18
+    rate: 
+      __class: ValueFloat
+      constantValue: 1.3
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 0.4
+    lifetime: 2
+    emitterName: 'silver-ring 1'
+    colorblindVisibility: 2
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    primitive: 
+      __class: VfxPrimitiveArbitraryQuad
+    blendMode: 4
+    birthColor: 
+      __class: ValueColor
+      constantValue: (0.968627, 0.894118, 0.109804, 0.501961)
+    Color: 
+      __class: ValueColor
+      dynamics: 
+        __class: VfxAnimatedColorVariableData
+        times: 
+          - 0
+          - 0.1
+          - 0.75382
+          - 1
+        values: 
+          - (1, 1, 1, 0)
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 1)
+          - (1, 1, 1, 0)
+    meshRenderFlags: 0
+    miscRenderFlags: 1
+    isUniformScale: True
+    isGroundLayer: True
+    birthRotation0: 
+      __class: ValueVector3
+      constantValue: (40, 0, 75)
+    isLocalOrientation: False
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (50, 1, 1)
+    scale0: 
+      __class: ValueVector3
+      dynamics: 
+        __class: VfxAnimatedVector3fVariableData
+        times: 
+          - 0
+          - 0.4
+          - 1
+        values: 
+          - (0.1, 0.66, 0.66)
+          - (0.5, 0.389378, 0.61833)
+          - (1, 1, 1)
+    texture: 'ASSETS/Shared/Particles/PingUpdate/PNG/Ripple_NoShadow.tex'
+  - 
+    __class: VfxEmitterDefinitionData
+    rate: 
+      __class: ValueFloat
+      constantValue: 1
+    particleLifetime: 
+      __class: ValueFloat
+      constantValue: 2.25
+    particleLinger: 12
+    lifetime: 2
+    isSingleParticle: True
+    emitterName: 'MIA CB'
+    importance: 2
+    colorblindVisibility: 2
+    birthVelocity: 
+      __class: ValueVector3
+      constantValue: (0, 170, 0)
+    birthDrag: 
+      __class: ValueVector3
+      constantValue: (0, 8, 0)
+    bindWeight: 
+      __class: ValueFloat
+      constantValue: 1
+    EmitterPosition: 
+      __class: ValueVector3
+      constantValue: (0, 20, 0)
+    particleColorTexture: 'ASSETS/Shared/Particles/alpha_20_03.dds'
+    blendMode: 1
+    pass: 25
+    miscRenderFlags: 5
+    isUniformScale: True
+    birthScale0: 
+      __class: ValueVector3
+      constantValue: (32, 1, 1)
+    texture: 'ASSETS/Shared/Particles/PingUpdate/Need/Enemy_Missing.dds'
+particleName: 'SR_Pings_Missing'
+particlePath: 'Shared/Particles/SR_Pings_Missing'
+flags: 396
+drawingLayer: 1
+
+=== 0xd2343ed1  [GlobalResourceResolver]
+resourceMap: 
+  #MissingInstant: link:Shared/Particles/MissingInstant
+  #MissingBone: link:Shared/Particles/MissingBone
+  #MissingLingering: link:Shared/Particles/MissingLingering
+  #globalhit_physical: link:Shared/Particles/globalhit_physical
+  #Cursor_Moveto: link:Shared/Particles/Cursor_Moveto
+  #globalhit_orange_tar: link:Shared/Particles/globalhit_orange_tar
+  #BloodSlash: link:Shared/Particles/BloodSlash
+  #globalhit_bloodslash_crit: link:Shared/Particles/globalhit_bloodslash_crit
+  #Global_Haste: link:Shared/Particles/Global_Haste
+  #globalhit_bloodslash: link:Shared/Particles/globalhit_bloodslash
+  #globalhit_yellow_tar: link:Shared/Particles/globalhit_yellow_tar
+  #Global_Poison_Child_Sphere_Explode: link:Shared/Particles/Global_Poison_Child_Sphere_Explode
+  #Global_Poison_Child: link:Shared/Particles/Global_Poison_Child
+  #Global_Poison: link:Shared/Particles/Global_Poison
+  #globalhit_physical_crit: link:Shared/Particles/globalhit_physical_crit
+  #Shared_UI_DottedBeamIndicator: link:Shared/Particles/Shared_UI_DottedBeamIndicator
+  #Tutorial_Cinematic_CameraBound: link:Shared/Particles/Tutorial_Cinematic_CameraBound
+  #Tutorial_CinematicFade_CameraBound: link:Shared/Particles/Tutorial_CinematicFade_CameraBound
+  #tutorial_runway_arrows: link:Shared/Particles/tutorial_runway_arrows
+  #Preseason_Outer_Turret_Vulnerable_State: link:Shared/Particles/Preseason_Outer_Turret_Vulnerable_State
+  #PreSeason_Palisade_Pip: link:Shared/Particles/PreSeason_Palisade_Pip
+  #PreSeason_Palisade_Pip_Open: link:Shared/Particles/PreSeason_Palisade_Pip_Open
+  #PreSeason_Palisade_Burn: link:Shared/Particles/PreSeason_Palisade_Burn
+  #Preseason_Palisades_Demolish_Tar: link:Shared/Particles/Preseason_Palisades_Demolish_Tar
+  #Preseason_Palisades_Resists_Stage_1: link:Shared/Particles/Preseason_Palisades_Resists_Stage_1
+  #Preseason_Palisades_Resists_Stage_2: link:Shared/Particles/Preseason_Palisades_Resists_Stage_2
+  #Preseason_Palisades_Resists_Stage_3: link:Shared/Particles/Preseason_Palisades_Resists_Stage_3
+  #Preseason_Palisades_Resists_Stage_4: link:Shared/Particles/Preseason_Palisades_Resists_Stage_4
+  #PreSeason_Turret_Shield_Break_Reward_Child: link:Shared/Particles/PreSeason_Turret_Shield_Break_Reward_Child
+  #PreSeason_Turret_Shield_Break_Reward: link:Shared/Particles/PreSeason_Turret_Shield_Break_Reward
+  #PreSeason_Turret_Shield_Shielded: link:Shared/Particles/PreSeason_Turret_Shield_Shielded
+  #PreSeason_Turret_Shield_Order_Flicker: link:Shared/Particles/PreSeason_Turret_Shield_Order_Flicker
+  #PreSeason_Turret_Shield_Chaos_Flicker: link:Shared/Particles/PreSeason_Turret_Shield_Chaos_Flicker
+  #PreSeason_Turret_Shield_Gold_Reward_Mis: link:Shared/Particles/PreSeason_Turret_Shield_Gold_Reward_Mis
+  #SRU_Baron_rune04: link:Maps/Particles/SR/SRU_Baron_rune04
+  #Shield_Break: link:Shared/Particles/Shield_Break
+  #Global_Slow: link:Shared/Particles/Global_Slow
+  #Global_Debuff_ArmorShred: link:Shared/Particles/Global_Debuff_ArmorShred
+  #Global_Debuff_Armor_MR_Shred: link:Shared/Particles/Global_Debuff_Armor_MR_Shred
+  #SRE_Dragon_Air_Soul_Buff: link:Shared/Particles/SRE_Dragon_Air_Soul_Buff
+  #SRE_Dragon_Earth_Soul_Buff: link:Shared/Particles/SRE_Dragon_Earth_Soul_Buff
+  #SRE_Dragon_Fire_Soul_Buff: link:Shared/Particles/SRE_Dragon_Fire_Soul_Buff
+  #SRE_Dragon_Water_Soul_Buff: link:Shared/Particles/SRE_Dragon_Water_Soul_Buff
+  #SRX_Buf_Blue: link:Shared/Particles/SRX_Buf_Blue
+  #SRX_Buf_Red: link:Shared/Particles/SRX_Buf_Red
+  #SRX_Buf_Red_Burn: link:Shared/Particles/SRX_Buf_Red_Burn
+  #ChampBountyGet_T1: link:Shared/Particles/ChampBountyGet_T1
+  #ChampBountyGet_T2: link:Shared/Particles/ChampBountyGet_T2
+  #ChampBountyGet_Child: link:Shared/Particles/ChampBountyGet_Child
+  #AbilityResourceThresholdIndicator_Moonlight: link:ClientStates/Gameplay/UX/LoL/Champ/Aphelios/Particles/AbilityResourceThresholdIndicator_Moonlight
+  #Global_SS_Exhaust: link:Shared/Particles/Global_SS_Exhaust
+  #SRU_Chaos_Turret_Idle_glow: link:Shared/Particles/SRU_Chaos_Turret_Idle_glow
+  #SRU_Chaos_Inhibitor_Explosion: link:Shared/Particles/SRU_Chaos_Inhibitor_Explosion
+  #SRU_Chaos_Turret_Sparkles: link:Shared/Particles/SRU_Chaos_Turret_Sparkles
+  #SRU_ChaosTurret1_break1: link:Shared/Particles/SRU_ChaosTurret1_break1
+  #SRU_ChaosTurret1_break2: link:Shared/Particles/SRU_ChaosTurret1_break2
+  #SRU_Chaos_Turret1_Explode: link:Shared/Particles/SRU_Chaos_Turret1_Explode
+  #SRU_ChaosTurret1_break3: link:Shared/Particles/SRU_ChaosTurret1_break3
+  #SRU_ChaosTurret1_Rubble: link:Shared/Particles/SRU_ChaosTurret1_Rubble
+  #SRU_ChaosTurret1_Rubble_dust: link:Shared/Particles/SRU_ChaosTurret1_Rubble_dust
+  #SRU_ChaosTurret_onHit_dust: link:Shared/Particles/SRU_ChaosTurret_onHit_dust
+  #SRU_OrderTurret1_break1: link:Shared/Particles/SRU_OrderTurret1_break1
+  #SRU_Order_Turret_Sparkles: link:Shared/Particles/SRU_Order_Turret_Sparkles
+  #SRU_Order_Turret1_Explode: link:Shared/Particles/SRU_Order_Turret1_Explode
+  #SRU_OrderTurret_onHit_dust: link:Shared/Particles/SRU_OrderTurret_onHit_dust
+  #SRU_OrderTurret1_break2: link:Shared/Particles/SRU_OrderTurret1_break2
+  #SRU_OrderTurret1_break3: link:Shared/Particles/SRU_OrderTurret1_break3
+  #SRU_OrderTurret1_Rubble_dust: link:Shared/Particles/SRU_OrderTurret1_Rubble_dust
+  #SRUAP_ChaosTurret1_ambientGlow: link:Shared/Particles/SRUAP_ChaosTurret1_ambientGlow
+  #LOC_Stun: link:Shared/Particles/LOC_Stun
+  #LOC_Silence: link:Shared/Particles/LOC_Silence
+  #LaserSight_Beam_Disabled: link:Shared/Particles/LaserSight_Beam_Disabled
+  #Global_SS_Ignite: link:Shared/Particles/Global_SS_Ignite
+  #Global_SS_Ignite_Tick: link:Shared/Particles/Global_SS_Ignite_Tick
+  #GrievousWounds_Small: link:Shared/Particles/GrievousWounds_Small
+  #GrievousWounds_Large: link:Shared/Particles/GrievousWounds_Large
+  #LuxPrismaticWave_shield: link:Shared/Particles/LuxPrismaticWave_shield
+  #ShieldReduction_Large: link:Shared/Particles/ShieldReduction_Large
+  #ShieldReduction_Small: link:Shared/Particles/ShieldReduction_Small
+  #Summoner_Snowball_Mis: link:Shared/Particles/Summoner_Snowball_Mis
+  #HA_Chaos_Turret_Weapon_Glow: link:Shared/Particles/HA_Chaos_Turret_Weapon_Glow
+  #HA_Order_Turret_Weapon_Glow: link:Shared/Particles/HA_Order_Turret_Weapon_Glow
+  #ARAMHealthPickup_AOE: link:Shared/Particles/ARAMHealthPickup_AOE
+  #IDAHOTB_Homeguard_Trail_Tanz: link:Shared/Particles/IDAHOTB_Homeguard_Trail_Tanz
+  #IDAHOTB_Homeguard_Trail_Obsi: link:Shared/Particles/IDAHOTB_Homeguard_Trail_Obsi
+  #IDAHOTB_Homeguard_Trail_Rose: link:Shared/Particles/IDAHOTB_Homeguard_Trail_Rose
+  #IDAHOTB_Homeguard_Trail_Sapp: link:Shared/Particles/IDAHOTB_Homeguard_Trail_Sapp
+  #IDAHOTB_Homeguard_Trail_Cats: link:Shared/Particles/IDAHOTB_Homeguard_Trail_Cats
+  #IDAHOTB_Homeguard_Trail_Citr: link:Shared/Particles/IDAHOTB_Homeguard_Trail_Citr
+  #IDAHOT_Homeguard_Trail: link:Shared/Particles/IDAHOT_Homeguard_Trail
+  #Global_Taunt: link:Shared/Particles/Global_Taunt
+  #LOC_Taunt: link:Shared/Particles/LOC_Taunt
+  #Global_Taunt_multi_unit: link:Shared/Particles/Global_Taunt_multi_unit
+  #sru_dragon_ruined_Buff_Will_Revive: link:Shared/Particles/sru_dragon_ruined_Buff_Will_Revive
+  #0xd9467db2: link:Shared/Particles/TFT5_Kitchen_Pix_child
+  #UltBook_Camille_R_Indicator_Edge_death: link:Shared/Particles/UltBook_Camille_R_Indicator_Edge_death
+  #SRComebacks_Dimensions_Arena: link:Shared/Particles/SRComebacks_Dimensions_Arena
+  #Timer_Ring_10s_Yellow: link:Shared/Particles/Timer_Ring_10s_Yellow
+  #SR_Comebacks_Blue_Glow: link:Shared/Particles/SR_Comebacks_Blue_Glow
+  #Default_Camouflage_Ring: link:Shared/Particles/Default_Camouflage_Ring
+  #Default_Camouflage_Ring_Timer_10s: link:Shared/Particles/Default_Camouflage_Ring_Timer_10s
+  #Default_Camouflage_Ring_Revealer_Enemy_Low: link:Shared/Particles/Default_Camouflage_Ring_Revealer_Enemy_Low
+  #Default_Camouflage_Ring_Revealer_Ally: link:Shared/Particles/Default_Camouflage_Ring_Revealer_Ally
+  #Default_Camouflage_Arc_Revealer_Enemy: link:Shared/Particles/Default_Camouflage_Arc_Revealer_Enemy
+  #Default_Camouflage_Ring_Revealed: link:Shared/Particles/Default_Camouflage_Ring_Revealed
+  #Gold_Shower: link:Shared/Particles/Gold_Shower
+  #Default_Camouflage_Ring_Revealer_Pulse_Ally: link:Shared/Particles/Default_Camouflage_Ring_Revealer_Pulse_Ally
+  #Default_Camouflage_Ring_Revealer_Pulse_Enemy: link:Shared/Particles/Default_Camouflage_Ring_Revealer_Pulse_Enemy
+  #Dragon_Indicator_Hextech: link:Shared/Particles/Dragon_Indicator_Hextech
+  #Dragon_Indicator_Chemtech: link:Shared/Particles/Dragon_Indicator_Chemtech
+  #Shared_Red_Arrow: link:Shared/Particles/Shared_Red_Arrow
+  #Shared_Green_Arrow: link:Shared/Particles/Shared_Green_Arrow
+  #sru_dragon_ruined_TowerDebuff: link:Shared/Particles/sru_dragon_ruined_TowerDebuff
+  #GlobalCamouflageShimmer: link:Shared/Particles/GlobalCamouflageShimmer
+  #SummonerTeleportUpgrade_transform: link:Shared/Particles/SummonerTeleportUpgrade_transform
+  #IDAHOTB_Homeguard_Trail_Mint: link:Shared/Particles/IDAHOTB_Homeguard_Trail_Mint
+  #Recall_Honor_TeleportHome: link:Shared/Particles/Recall_Honor_TeleportHome
+  #Recall_Honor_TeleportArrive: link:Shared/Particles/Recall_Honor_TeleportArrive
+  #Recall_Challenger_2022_TeleportArrive: link:Shared/Particles/Recall_Challenger_2022_TeleportArrive
+  #Recall_Challenger_2022_TeleportHome: link:Shared/Particles/Recall_Challenger_2022_TeleportHome
+  #Recall_Challenger_2022_TeleportHome_ARAM: link:Shared/Particles/Recall_Challenger_2022_TeleportHome_ARAM
+  #Recall_Honor_TeleportHome_ARAM: link:Shared/Particles/Recall_Honor_TeleportHome_ARAM
+  #SRP_1: link:Shared/Particles/SR_Pings_Danger
+  #SRP_2: link:Shared/Particles/SR_Pings_OMW
+  #SRP_3: link:Shared/Particles/SR_Pings_Assist
+  #SRP_5: link:Shared/Particles/SR_Pings_EnemyVision
+  #SRP_8: link:Shared/Particles/SR_Pings_Defend
+  #SRP_14: link:Shared/Particles/SR_Pings_Missing
+  #SRP_15: link:Shared/Particles/SR_Pings_Blue
+  #SRP_16: link:Shared/Particles/SR_Pings_Attack
+  #SRP_17: link:Shared/Particles/SR_Pings_Caution
+  #SRP_4: link:Shared/Particles/SR_Pings_All_In
+  #SRP_6: link:Shared/Particles/SR_Pings_EnemyVisionCleared
+  #SRP_7: link:Shared/Particles/SR_Pings_NeedVision
+  #SRP_9: link:Shared/Particles/SR_Pings_Push
+  #SRP_10: link:Shared/Particles/SR_Pings_Retreat
+  #0x791bdfbf: link:Shared/Particles/SR_Pings_Bait
+  #SRP_12: link:Shared/Particles/SR_Pings_Retreat
+  #SharedWardTracker: link:Shared/Particles/SharedWardTracker
+  #SRP_13: link:Shared/Particles/SR_Pings_Hold
+  #SharedWardTracker_Pingable: link:Shared/Particles/SharedWardTracker_Pingable
+  #0x2e740aee: link:Shared/Particles/SR_Pings_NeedVision_Persistent
+  #SharedWardTracker_Tar: link:Shared/Particles/SharedWardTracker_Tar
+  #SharedWardTracker_Timer_10s: link:Shared/Particles/SharedWardTracker_Timer_10s
+  #SharedWardTracker_Permanent: link:Shared/Particles/SharedWardTracker_Permanent
+  #SharedWardTracker_Timer_20s: link:Shared/Particles/SharedWardTracker_Timer_20s
+  #SharedWardTracker_Timer_30s: link:Shared/Particles/SharedWardTracker_Timer_30s
+  #SharedWardTracker_Timer_40s: link:Shared/Particles/SharedWardTracker_Timer_40s
+  #SharedWardTracker_Timer_50s: link:Shared/Particles/SharedWardTracker_Timer_50s
+  #SharedWardTracker_Timer_60s: link:Shared/Particles/SharedWardTracker_Timer_60s
+  #SharedWardTracker_Timer_5s: link:Shared/Particles/SharedWardTracker_Timer_5s
+  #SharedWardTracker_Timer_70s: link:Shared/Particles/SharedWardTracker_Timer_70s
+  #SharedWardTracker_Timer_80s: link:Shared/Particles/SharedWardTracker_Timer_80s
+  #SharedWardTracker_Timer_90s: link:Shared/Particles/SharedWardTracker_Timer_90s
+  #VP_Test_VFX: link:ClientStates/Gameplay/UX/LoL/LoLObjectiveVoteResults/VFX/VP_Test_VFX
+  #0xf110e350: link:Shared/Particles/SS_DogSmite
+  #AvatarDR_BlockHit: link:Shared/Particles/AvatarDR_BlockHit
+  #0x6fef71df: link:Shared/Particles/Warwick_Skin10_W_tar_overhead
+  #0x1c3e7028: link:Items/1101/Particles/1101_Stacks_Ready
+  #0xbb53dc07: link:Items/1103/Particles/1103_AvatarUpgrade_ShieldCollect
+  #0xdb0a1bb9: link:Items/1103/Particles/1103_AvatarUpgrade_child
+  #0x5be95bd1: link:Items/1103/Particles/1103_AvatarUpgrade_child2
+  #0x7fd35904: link:Characters/SRU_Jungle_Companions/Skins/Skin1/Particles/SRU_Jungle_Companions_Skin01_SS_CatSmite
+  #0xc95b9ebc: link:Characters/SRU_Jungle_Companions/Skins/Skin2/Particles/SRU_Jungle_Companions_Base_SS_LizardSmite
+  #Monster_Heal_Pickup: link:Shared/Particles/Monster_Heal_Pickup
+  #Monster_Heal_Impact: link:Shared/Particles/Monster_Heal_Impact
+  #SS_BaseSmite: link:Shared/Particles/SS_BaseSmite
+  #Spirit_Animal_Agro_01: link:Shared/Particles/Spirit_Animal_Agro_01
+  #SharedWardTracker_Spectator: link:Shared/Particles/SharedWardTracker_Spectator
+  #Trinket_SweepingLens_NonChamp_Avatar: link:Shared/Particles/Trinket_SweepingLens_NonChamp_Avatar
+  #Trinket_SweepingLens_Champ_Avatar: link:Shared/Particles/Trinket_SweepingLens_Champ_Avatar
+  #Trinket_SweepingLens_Ward_Avatar: link:Shared/Particles/Trinket_SweepingLens_Ward_Avatar
+  #SharedWardTracker_Spectator_Blue: link:Shared/Particles/SharedWardTracker_Spectator_Blue
+  #SRU_blueBuff_share: link:Shared/Particles/SRU_blueBuff_share
+  #SRU_redBuffshare: link:Shared/Particles/SRU_redBuffshare
+  #SRU_BuffShare_Cas_Glitter_Child: link:Shared/Particles/SRU_BuffShare_Cas_Glitter_Child
+  #SRU_BuffTransfer_Mis_Blue: link:Shared/Particles/SRU_BuffTransfer_Mis_Blue
+  #SRU_BuffTransfer_Mis_Red: link:Shared/Particles/SRU_BuffTransfer_Mis_Red
+  #SRU_Blue_BuffTransfer_buf: link:Shared/Particles/SRU_Blue_BuffTransfer_buf
+  #SRU_Red_BuffTransfer_buf: link:Shared/Particles/SRU_Red_BuffTransfer_buf
+  #SLIME_FireTrail: link:Maps/Shipping/Map21/Particles/SLIME_FireTrail
+  #SLIME_FireTrailNoSound: link:Maps/Shipping/Map21/Particles/SLIME_FireTrailNoSound
+  #0x1901956b: link:Shared/Particles/TEMP_Jungle_Monster_AoE_Nova_Indicator
+  #0xe5342e8f: link:Shared/Particles/TEMP_Jungle_Monster_AoE_Nova_Indicator_linger
+  #0x94044649: link:Shared/Particles/global_Watched
+  #Summoner_Snowball_Dash: link:Shared/Particles/Summoner_Snowball_Dash
+  #Summoner_Snowball_Dash_Cast: link:Shared/Particles/Summoner_Snowball_Dash_Cast
+  #Summoner_Snowball_Dash_Arrival: link:Shared/Particles/Summoner_Snowball_Dash_Arrival
+  #Summoner_Snowball_Tagged: link:Shared/Particles/Summoner_Snowball_Tagged
+  #Summoner_Snowball_Tag_Activation: link:Shared/Particles/Summoner_Snowball_Tag_Activation
+  #Poro_Throw_Hit: link:Shared/Particles/Poro_Throw_Hit
+  #0x9927d8d2: link:Shared/Particles/3050_FireIce_Storm_child
+  #0xba83b238: link:0x00000000
+  #0xba8173a1: link:0x00000000
+  #0x86229e47: link:0x00000000
+  #0x46156d94: link:0x00000000
+  #0x07f29da7: link:0x00000000
+  #0xba7b6373: link:0x00000000
+  #0x7a7ed04a: link:0x00000000
+  #0x47e63674: link:0x00000000
+  #0x8624dcde: link:0x00000000
+  #0x861393bd: link:0x00000000
+  #0x07f4dc3e: link:0x00000000
+  #0x07e3931d: link:0x00000000
+  #0xf4ba5832: link:Shared/Particles/3002_Speed_Max_child
+  #Durian_VFX_LLCollection_Missile: link:Shared/Particles/Durian_VFX_LLCollection_Missile
+  #Durian_VFX_LLCollection_Caught: link:Shared/Particles/Durian_VFX_LLCollection_Caught
+  #Durian_VFX_LLCollection_Failed: link:Shared/Particles/Durian_VFX_LLCollection_Failed
+  #Durian_VFX_LLCollection_PrestigeLL_Avatar: link:Shared/Particles/Durian_VFX_LLCollection_PrestigeLL_Avatar
+  #Durian_VFX_LLCollection_Brush_Sparklies: link:Shared/Particles/Durian_VFX_LLCollection_Brush_Sparklies
+  #0x44e182d3: link:Shared/Particles/Durian_Mercy_Sad
+  #0x7a9541e2: link:Shared/Particles/Durian_Mercy_Angry
+  #Durian_VFX_LLCollection_Angry: link:Shared/Particles/Durian_VFX_LLCollection_Angry
+  #Durian_VFX_LLCollection_Spawn: link:Shared/Particles/Durian_VFX_LLCollection_Spawn
+  #0xa5450f18: link:Shared/Particles/Confetti
+  #0x48f71d6a: link:Shared/Particles/Cowboy_Hat
+  #Durian_Epitaph_DeadMinion_Celebration: link:Shared/Particles/Durian_Epitaph_DeadMinion_Celebration
+  #0x7f52f3e2: link:Shared/Particles/MissedCannonMinion
+  #Durian_LLCollection_CatchIndicator: link:Shared/Particles/Durian_LLCollection_CatchIndicator
+  #Durian_HighScore: link:Shared/Particles/Durian_HighScore
+  #Durian_ChooChooTrain_BoardIndicator: link:Shared/Particles/Durian_ChooChooTrain_BoardIndicator
+  #Durian_ChooChooTrain_Disappear: link:Shared/Particles/Durian_ChooChooTrain_Disappear
+  #Durian_ChooChooTrain_EngineRunning: link:Shared/Particles/Durian_ChooChooTrain_EngineRunning
+  #Durian_ChooChooTrain_Spawn: link:Shared/Particles/Durian_ChooChooTrain_Spawn
+  #Durian_ChooChooTrain_BoardingBeam: link:Shared/Particles/Durian_ChooChooTrain_BoardingBeam
+  #Durian_ChooChooTrain_CompartmentLink: link:Shared/Particles/Durian_ChooChooTrain_CompartmentLink
+

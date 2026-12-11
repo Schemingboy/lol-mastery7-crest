@@ -1,0 +1,31 @@
+# Loadouts/SummonerEmotes/Particles/Masteries/Crest_Skin07_01
+
+Source: 14.9 `summoneremotes.65559343.bin`, decoded by scripts/binread.py. Values copied verbatim. Time unit: seconds.
+
+| start | emitter lifetime | particle life | emitter | texture | blend | key fields |
+|---|---|---|---|---|---|---|
+| 0 | 0.1 | 0.15 | Glow_01 | Mastery_Glow_01.dds | 4 | {"rate": "1", "particleLinger": "10.15", "isSingleParticle": true, "EmitterPosition": "(0, 330, 0)", "Color": "curve[0→(1, 1, 1, 1), 1→(1, 1, 1, 0)]", "birthScale0": "(60, 60, 0)", "flipbook": "9f@30fps div(3, 3)"} |
+| 0 | 0.1 | 4 | Temp_MeshAnim | Mastery_Crest_07.dds + mesh Crest_Skin07_01.skn | 1 | {"rate": "1", "isSingleParticle": true, "EmitterPosition": "(0, 250, 0)", "disableBackfaceCull": "True", "birthRotation0": "(25, 0, 0)", "isLocalOrientation": false} |
+| 0 | 0.1 | 0.3 | Ring_1 | Mastery_Glow_06.dds | 4 | {"rate": "1", "particleLinger": "10.3", "isSingleParticle": true, "EmitterPosition": "(0, 330, 0)", "Color": "curve[0→(1, 1, 1, 1), 1→(1, 1, 1, 0)]", "birthScale0": "(80, 80, 80)", "scale0": "curve[0→(0.2, 0.2, 0.2), 0.3→(0.8, 0.8, 0.8), 1→(1, 1, 1)]", "flipbook": "16f@30fps div(4, 4)"} |
+| 0 | 4 | const 2.5; curve[0→2.5, (+random tables)] | sparkles1 | Mastery_Sparks_06.dds | 4 | {"rate": "8", "particleLinger": "12.5", "birthVelocity": "const (25, 50, 25); curve[0→(25, 50, 25), (+random tables)]", "birthDrag": "const (1, 1, 1); curve[0→(1, 1, 1), (+random tables)]", "velocity": "const (1, 15, 1); curve[0→(2.075, 31.875, 2.15), 0.4→(1.575, 22.875, 1.65), 0.7→(0.725, 11.25, 0.975), 1→(0, 0, 0)]", "drag": "const (1, 1, 1); curve[0→(0, 0, 0), 1→(2, 2, 2)]", "worldAcceleration": "const (0, -1330, 0); curve[0→(0, -0, 0), 1→(0, -0, 0)]", "emissionMeshScale": "1.2", "SpawnShape": {"radius": "18"}, "EmitterPosition": "(0, 280, 0)", "Color": "curve[0→(1, 1, 1, 1), 0.5→(1, 1, 1, 1), 1→(1, 1, 1, -0)]", "particleIsLocalOrientation": true, "isUniformScale": true, "birthRotation0": "curve[0→(0, 0, 0), (+random tables)]", "isLocalOrientation": false, "birthScale0": "const (15, 15, 1); curve[0→(15, 15, 1), (+random tables)]", "scale0": "curve[0→(1, 1, 1), 0.1→(1, 1, 1), 0.35→(1, 1, 1), 0.6→(1, 1, 1), 0.7→(0.525, 1, 1), 0.8→(0.2, 1, 1), 1→(0, 1, 1)]"} |
+| 0.21 | 0.31 | 0.1 | Glow_2 | Mastery_Glow_01.dds | 4 | {"rate": "1", "particleLinger": "10.1", "isSingleParticle": true, "EmitterPosition": "(-30, 310, 0)", "Color": "curve[0→(1, 1, 1, 1), 1→(1, 1, 1, 0)]", "birthRotation0": "const (1, 1, 0); curve[0→(1, 1, 0), (+random tables)]", "birthScale0": "(60, 60, 0)", "flipbook": "9f@30fps div(3, 3)"} |
+| 0.3 | 0.4 | 0.3 | Glow_3 | Mastery_Glow_01.dds | 4 | {"rate": "1", "particleLinger": "10.3", "isSingleParticle": true, "EmitterPosition": "(0, 300, 0)", "Color": "curve[0→(1, 1, 1, 1), 1→(1, 1, 1, 0)]", "birthScale0": "(120, 120, 0)", "flipbook": "9f@30fps div(3, 3)"} |
+| 1.2 | 8.2 | 0.3 | SparklesRight | Mastery_Sparks_02.dds | 4 | {"rate": "20", "particleLinger": "10.3", "isSingleParticle": true, "birthVelocity": "(0, 300, 0)", "SpawnShape": {"emitRotationAngles": ["const 1; curve[0→1, (+random tables)]", "const 1; curve[0→1, (+random tables)]"], "emitRotationAxes": ["(1, 0, 0)", "(0, 1, 0)"]}, "EmitterPosition": "(0, 330, 0)", "birthColor": "(1, 0.972549, 0.560784, 1)", "Color": "curve[0→(1, 1, 1, 1), 0.3→(1, 1, 1, 1), 1→(0.729412, 0.564706, 0.07451, 1)]", "colorLookUpTypeY": "3", "particleIsLocalOrientation": true, "isUniformScale": true, "birthRotation0": "(90, 0, 0)", "birthScale0": "const (10, 10, 0); curve[0→(10, 10, 0), (+random tables)]", "scale0": "curve[0→(0, 0, 0), 0.1→(2, 2, 0), 0.2→(1, 1, 1), 1→(0, 0, 0)]"} |
+| 1.2 | 1.3 | 0.3 | Ring_2 | Mastery_Glow_06.dds | 4 | {"rate": "1", "particleLinger": "10.3", "isSingleParticle": true, "EmitterPosition": "(0, 330, 0)", "Color": "curve[0→(1, 1, 1, 1), 1→(1, 1, 1, 0)]", "birthScale0": "(80, 80, 80)", "scale0": "curve[0→(0.2, 0.2, 0.2), 0.3→(0.8, 0.8, 0.8), 1→(1, 1, 1)]", "flipbook": "16f@30fps div(4, 4)"} |
+| 1.3 | 1.4 | const 0.3; curve[0→0.3, (+random tables)] | Sparks_1 | Mastery_Glow_01.dds | 4 | {"rate": "20", "particleLinger": "10.3", "isSingleParticle": true, "disabled": "True", "birthVelocity": "(0, 300, 0)", "birthDrag": "(0, 5, 5)", "SpawnShape": {"emitOffset": "const (10, 10, 10); curve[0→(10, 10, 10), (+random tables)]", "emitRotationAngles": ["const 1; curve[0→1, (+random tables)]", "const 1; curve[0→1, (+random tables)]"], "emitRotationAxes": ["(1, 0, 0)", "(0, 1, 0)"]}, "EmitterPosition": "(0, 330, 0)", "birthColor": "(1, 1, 1, 0.462745)", "Color": "curve[0→(1, 1, 1, 1), 1→(1, 1, 1, 0)]", "isUniformScale": true, "birthRotation0": "const (1, 0, 0); curve[0→(1, 0, 0), (+random tables)]", "birthScale0": "const (15, 15, 0); curve[0→(15, 15, 0), (+random tables)]", "flipbook": "9f@20fps div(3, 3)"} |
+| 1.3 | 1.4 | 0.3 | Ring_3 | Malphite_Skin06_Z_Ring_01.dds | 4 | {"rate": "1", "particleLinger": "10.3", "isSingleParticle": true, "EmitterPosition": "(0, 330, 0)", "Color": "curve[0→(1, 1, 1, 1), 1→(1, 1, 1, 0)]", "birthScale0": "(120, 120, 120)", "scale0": "curve[0→(0.2, 0.2, 0.2), 0.3→(0.8, 0.8, 0.8), 1→(1, 1, 1)]"} |
+| 1.5 | 3.5 | 1 | Aura | Mastery_Glow_09.dds | 4 | {"rate": "3", "particleLinger": "11", "EmitterPosition": "(0, 315, 0)", "birthColor": "(1, 1, 1, 0.588235)", "Color": "curve[0→(1, 1, 1, 0), 0.3→(1, 1, 1, 1), 1→(1, 1, 1, 0)]", "birthRotation0": "const (1, 1, 0); curve[0→(1, 1, 0), (+random tables)]", "birthScale0": "const (100, 100, 100); curve[0→(100, 100, 100), (+random tables)]", "scale0": "curve[0→(0.3, 0.3, 0.3), 1→(1, 1, 1)]"} |
+| 5.7 | 5.8 | 0.3 | Glow_end | Mastery_Glow_01.dds | 4 | {"rate": "1", "isSingleParticle": true, "EmitterPosition": "(0, 280, 0)", "Color": "curve[0→(1, 1, 1, 1), 1→(1, 1, 1, 0)]", "birthScale0": "(30, 30, 30)", "flipbook": "9f@30fps div(3, 3)"} |
+
+System-level fields:
+
+```
+{
+ "particleName": "'Crest_Skin07_01'",
+ "particlePath": "'Loadouts/SummonerEmotes/Particles/Masteries/Crest_Skin07_01'",
+ "soundPersistentDefault": "'Play_sfx_MasteryEmote_Level7_buffactivate'",
+ "flags": "193",
+ "Transform": "(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -205, 0, 1)",
+ "drawingLayer": "1"
+}
+```
