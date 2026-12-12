@@ -77,18 +77,98 @@ export function spawnList(defs, seed) {
   return list;
 }
 
+function srgbChannelToLinear(c) {
+  return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+}
+
+function linearChannelToSrgb(c) {
+  return c <= 0.0031308 ? c * 12.92 : 1.055 * Math.pow(c, 1 / 2.4) - 0.055;
+}
+
+/**
+ * Converts solid-alpha (alpha === 255 everywhere) additive glow textures into
+ * linear-equivalent straight-alpha RGBA so transparent canvases have zero black boxes
+ * while preserving exact RGB glow energy on dark backgrounds.
+ */
+function normalizeAdditiveTexture(texture) {
+  const image = texture.image;
+  if (!image || !image.width || !image.height) return texture;
+
+  const canvas = document.createElement('canvas');
+  canvas.width = image.width;
+  canvas.height = image.height;
+  const ctx = canvas.getContext('2d', { willReadFrequently: true });
+  ctx.drawImage(image, 0, 0);
+  const imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+  const data = imgData.data;
+
+  let minAlpha = 255;
+  for (let i = 3; i < data.length; i += 4) {
+    if (data[i] < minAlpha) minAlpha = data[i];
+  }
+  if (minAlpha < 255) return texture;
+
+  for (let i = 0; i < data.length; i += 4) {
+    const rl = srgbChannelToLinear(data[i] / 255);
+    const gl = srgbChannelToLinear(data[i + 1] / 255);
+    const bl = srgbChannelToLinear(data[i + 2] / 255);
+    const maxL = Math.max(rl, gl, bl);
+
+    if (maxL <= 1e-6) {
+      data[i] = 0;
+      data[i + 1] = 0;
+      data[i + 2] = 0;
+      data[i + 3] = 0;
+    } else {
+      data[i] = Math.round(clamp01(linearChannelToSrgb(rl / maxL)) * 255);
+      data[i + 1] = Math.round(clamp01(linearChannelToSrgb(gl / maxL)) * 255);
+      data[i + 2] = Math.round(clamp01(linearChannelToSrgb(bl / maxL)) * 255);
+      data[i + 3] = Math.round(clamp01(maxL) * 255);
+    }
+  }
+
+  ctx.putImageData(imgData, 0, 0);
+  const normalized = new THREE.CanvasTexture(canvas);
+  normalized.colorSpace = THREE.SRGBColorSpace;
+  normalized.needsUpdate = true;
+  return normalized;
+}
+
 /** Creates one sprite or ground plane per spawned particle. */
 export function makeNodes({ group, list, textures }) {
-  return list.map((particle) => {
-    const { def } = particle;
+  const additiveMaps = new Map();
+
+  const getMap = (def) => {
     let map = textures[def.tex];
+    if (!def.normal) {
+      if (!additiveMaps.has(def.tex)) {
+        additiveMaps.set(def.tex, normalizeAdditiveTexture(map));
+      }
+      map = additiveMaps.get(def.tex);
+    }
     if (def.flip) {
       map = map.clone();
       map.repeat.set(1 / def.flip[0], 1 / def.flip[1]);
       map.needsUpdate = true;
     }
+    return map;
+  };
 
-    const blending = def.normal ? THREE.NormalBlending : THREE.AdditiveBlending;
+  return list.map((particle) => {
+    const { def } = particle;
+    const map = getMap(def);
+    const blendProps = def.normal
+      ? { blending: THREE.NormalBlending }
+      : {
+          blending: THREE.CustomBlending,
+          blendEquation: THREE.AddEquation,
+          blendSrc: THREE.SrcAlphaFactor,
+          blendDst: THREE.OneFactor,
+          blendEquationAlpha: THREE.AddEquation,
+          blendSrcAlpha: THREE.OneFactor,
+          blendDstAlpha: THREE.OneMinusSrcAlphaFactor,
+        };
+
     let node;
     if (def.ground) {
       node = new THREE.Mesh(
@@ -97,9 +177,9 @@ export function makeNodes({ group, list, textures }) {
           map,
           transparent: true,
           depthWrite: false,
-          blending,
           fog: false,
           opacity: 0,
+          ...blendProps,
         })
       );
       node.rotation.x = -Math.PI / 2;
@@ -110,9 +190,9 @@ export function makeNodes({ group, list, textures }) {
           transparent: true,
           depthWrite: false,
           depthTest: false,
-          blending,
           fog: false,
           opacity: 0,
+          ...blendProps,
         })
       );
     }
