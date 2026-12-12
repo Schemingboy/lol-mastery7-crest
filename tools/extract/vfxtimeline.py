@@ -22,7 +22,7 @@ for kind in ("complexEmitterDefinitionData", "simpleEmitterDefinitionData"):
         start = float(e.get("timeBeforeFirstEmission", 0)); life = e.get("lifetime")
         rows.append((start, e))
 rows.sort(key=lambda r: r[0])
-L = [f"# {key}", "", f"Source: 14.9 `{os.path.basename(sys.argv[1])}`, decoded by scripts/binread.py. Values copied verbatim. Time unit: seconds.", "",
+L = [f"# {key}", "", f"Source: 14.9 `{os.path.basename(sys.argv[1])}`, decoded by tools/extract/binread.py. Values copied verbatim. Time unit: seconds.", "",
      "| start | emitter lifetime | particle life | emitter | texture | blend | key fields |", "|---|---|---|---|---|---|---|"]
 for start, e in rows:
     tex = str(e.get("texture", "")).split("/")[-1].strip("'")

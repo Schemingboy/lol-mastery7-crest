@@ -1,26 +1,30 @@
 ﻿<!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>七级 · 老版成就表情</title><link rel="icon" href="data:,">
-<style>
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#080b0d;color:#ddd9c9;font:14px/1.4 system-ui,sans-serif}
-canvas{display:block;width:100%;height:100%;cursor:pointer}header{position:fixed;left:28px;top:22px;pointer-events:none;font-size:14px;color:#8b948e;letter-spacing:.12em}
-header b{color:#c8b77e;font-weight:500}.bar{position:fixed;left:50%;bottom:25px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid #303a33;border-radius:10px;background:#101613e8}
-button,select{font:inherit;background:#18211c;color:#dedfce;border:1px solid #3b473d;border-radius:5px;padding:6px 10px;cursor:pointer}button:hover,select:hover{border-color:#b4a46a}input{width:260px;accent-color:#bfac61}output{min-width:92px;font-variant-numeric:tabular-nums;color:#adb5a8}#status{position:fixed;top:45%;width:100%;text-align:center;color:#a9b2a3}
-@media(max-width:700px){.bar{width:95%;gap:6px;padding:8px}input{min-width:35px;width:100px;flex:1}header{left:18px}.bar output{min-width:80px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>七级 · 老版成就表情</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-<header><b>VII</b> &nbsp; 七级成就 · 14.9</header>
-<canvas id="view" aria-label="点击带声音重播；空格重播；问号键切换"></canvas>
-<div id="status" role="status">正在展开…</div>
-<div class="bar" aria-label="播放控制">
-<select id="mode" aria-label="切换特效"><option value="crest">狗牌</option><option value="ping">? 信号</option></select>
-<button id="play" title="空格或点击画面带声重播">重播</button>
-<input id="seek" aria-label="时间轴，拖动时静音" type="range" min="0" max="6" step="0.001" value="0">
-<output id="time">0.00 / 6.0 s</output>
-<select id="speed" aria-label="速度，慢速静音"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select>
-</div>
-<script type="module" src="./app.js"></script>
-</body></html>
+  <header><b>VII</b> &nbsp; 七级成就 · 14.9</header>
+  <canvas id="view" aria-label="点击带声音重播；空格重播；问号键切换"></canvas>
+  <div id="status" role="status">正在展开…</div>
+  <div class="bar" aria-label="播放控制">
+    <select id="mode" aria-label="切换特效">
+      <option value="crest">狗牌</option>
+      <option value="ping">? 信号</option>
+    </select>
+    <button id="play" title="空格或点击画面带声重播">重播</button>
+    <input id="seek" aria-label="时间轴，拖动时静音" type="range" min="0" max="6" step="0.001" value="0">
+    <output id="time">0.00 / 6.0 s</output>
+    <select id="speed" aria-label="速度，慢速静音">
+      <option value="0.25">0.25×</option>
+      <option value="0.5">0.5×</option>
+      <option value="1" selected>1×</option>
+    </select>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

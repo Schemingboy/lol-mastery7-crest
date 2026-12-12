@@ -1,4 +1,4 @@
-"""Pull single files out of a WAD inside a Riot RMAN manifest, downloading only the chunks needed.
+"""Pull single files out of a WAD inside an RMAN manifest, downloading only the chunks needed.
 python wadpick.py <manifest> <wadpath> <outdir> <game-path> [<game-path> ...]
   game-path: lowercase asset path (hashed with xxh64) or 0x<16hex> hash.
 Downloads only the TOC chunks + chunks covering each hit. Prints MISS for paths not in that wad.

@@ -1,6 +1,6 @@
 # Shared/Particles/SR_Pings_Missing
 
-Source: 14.9 `shared.cdtb.bin`, decoded by scripts/binread.py. Values copied verbatim. Time unit: seconds.
+Source: 14.9 `shared.cdtb.bin`, decoded by tools/extract/binread.py. Values copied verbatim. Time unit: seconds.
 
 | start | emitter lifetime | particle life | emitter | texture | blend | key fields |
 |---|---|---|---|---|---|---|

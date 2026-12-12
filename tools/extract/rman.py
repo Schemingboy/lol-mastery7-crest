@@ -1,4 +1,4 @@
-"""Minimal Riot RMAN manifest reader + selective file downloader.
+"""Minimal RMAN manifest reader + selective file downloader.
 python rman.py list <manifest> [substr]          -> list files (size, path)
 python rman.py get <manifest> <path> <out>        -> download one file via ranged bundle requests
 """
