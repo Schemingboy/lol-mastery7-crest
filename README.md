@@ -1,6 +1,13 @@
 ![七级狗牌运行效果](reference/运行截图.png)
 
-# 七级狗牌与「?」信号
+# 七级狗牌与「?」信号 / Old Mastery 7 & "?" Missing Ping (1080p True Alpha)
+
+> **English Quick Start** — Offline WebGL player & reusable Three.js VFX module for the classic **Mastery 7 Emote** + **"?" Enemy Missing Ping**, rendered with **true RGBA transparency** (no chroma-key green spill) and original SFX.
+> - **For Video Editors (CapCut / Premiere / AE / DaVinci — zero setup)**: Go to [**Releases → v1.0.0**](https://github.com/Schemingboy/lol-mastery7-crest/releases/tag/v1.0.0), download the single 4 MB file `lol-mastery7-crest-player.html`, double-click it offline in any browser, and click **「导出透明素材」 (Export Transparent Pack)** to download a `.zip` with a `1080×1080` 30 fps RGBA PNG sequence (`frames/`) + original audio (`audio/`).
+> - **For OBS Live Overlay**: Add a Browser Source pointing to `lol-mastery7-crest-player.html?clean=1` (or `?mode=ping&clean=1` for the "?" ping) for a clean transparent overlay with all UI hidden.
+> - **URL Params**: `?mode=ping`, `?t=2.4`, `?bg=transparent|dark|black|magenta`, `?clean=1`.
+
+---
 
 老版 7 级成就表情与「?」敌人消失信号的独立 WebGL 播放器与可复用 Three.js 特效模块，默认输出透明通道，方便直接用于视频剪辑与直播叠加。
 
